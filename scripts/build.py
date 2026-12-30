@@ -49,12 +49,13 @@ def bundle(out: Path, files, header=""):
         parts.append(f"\n\n=== FILE: {f} ===\n\n" + (ROOT / f).read_text(encoding="utf-8"))
     out.write_text("".join(parts), encoding="utf-8")
 
-def write_workflows(dest: Path, prefix: str):
+def write_workflows(dest: Path, prefix: str, yaml_frontmatter: bool = True):
     dest.mkdir(parents=True, exist_ok=True)
     for cmd, desc, files in COMMANDS:
         reads = " ".join(f"`{prefix}/{f}`" for f in files)
+        head = f"---\ndescription: {desc}\n---\n\n# /re-{cmd}\n\n" if yaml_frontmatter else f"# /re-{cmd}\n\n{desc}.\n\n"
         (dest / f"re-{cmd}.md").write_text(
-            f"---\ndescription: {desc}\n---\n\n# /re-{cmd}\n\n"
+            head +
             f"1. Read `{prefix}/SKILL.md` (router, core rules, quality gate).\n"
             f"2. Read: {reads}\n"
             "3. Apply them to the user's input (ask at most one question; otherwise use [PLACEHOLDERS]).\n"
@@ -95,12 +96,12 @@ def main():
     legacy.mkdir(parents=True)
     shutil.copy2(P / "cursor" / f"{NAME}.mdc", legacy / f"{NAME}.mdc")
 
-    # Windsurf
-    rules = DIST / "windsurf" / ".windsurf" / "rules"
+    # Windsurf / Devin Desktop: native skill + optional workflows (+ legacy rule)
+    copy_skill(DIST / "windsurf" / ".windsurf" / "skills" / NAME)
+    write_workflows(DIST / "windsurf" / ".windsurf" / "workflows", f".windsurf/skills/{NAME}", yaml_frontmatter=False)
+    rules = DIST / "windsurf" / "legacy-rule" / ".windsurf" / "rules"
     rules.mkdir(parents=True)
     shutil.copy2(P / "windsurf" / "rule.md", rules / f"{NAME}.md")
-    write_workflows(DIST / "windsurf" / ".windsurf" / "workflows", NAME)
-    copy_skill(DIST / "windsurf" / NAME)
 
     # Antigravity
     copy_skill(DIST / "antigravity" / ".agents" / "skills" / NAME)

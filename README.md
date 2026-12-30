@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![Validate](https://github.com/igjitendra/real-estate-whatsapp-marketing-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/igjitendra/real-estate-whatsapp-marketing-pro/actions/workflows/ci.yml)
 
-**Version 1.1.0** · Free and open source (MIT). A modular AI skill that works as a complete WhatsApp marketing department for real estate professionals.
+**Version 1.2.0** · Free and open source (MIT). A modular AI skill that works as a complete WhatsApp marketing department for real estate professionals.
 
 **Download:** get the ready-to-install ZIP from [Releases](https://github.com/igjitendra/real-estate-whatsapp-marketing-pro/releases/latest). No build needed.
 
@@ -41,7 +41,7 @@ Paste a messy broker forward and get a clean, compliant, ready-to-send message i
 | ChatGPT (Custom GPT / Projects) | Instructions + knowledge files | Adapter (no native skill install) |
 | OpenAI API / Agents SDK | System prompt (+ file search) | Adapter |
 | Cursor | Agent Skill folder in `.cursor/skills/` (rule file for older versions) | ✅ native skill |
-| Windsurf | Rule + `/re-*` workflows + skill files | Adapter |
+| Windsurf (Devin Desktop) | Agent Skill folder in `.windsurf/skills/` + optional `/re-*` workflows | ✅ native skill |
 | Google Antigravity | Agent Skill folder + workflows | ✅ native skill |
 | Any LLM (Gemini, Llama, Mistral, local models, n8n AI Agent…) | Single-file prompt: full (~30k tokens), lite (~11k) or compact (~1.5k) | Adapter |
 
@@ -84,7 +84,7 @@ More in **[EXAMPLES.md](EXAMPLES.md)**.
 | `/audit` `/compliance` | Compliance audit |
 | `/analytics` | Performance analysis |
 | `/profile` | Save your brand details for the session |
-| `/help` | List commands |
+| `/re-help` | List commands (`/help` is often taken by the host app) |
 Commands are optional. Plain language works too ("make this shorter", "is this allowed?").
 
 ## Module structure
@@ -115,7 +115,9 @@ The skill is free. If you'd like help putting it to work, paid services are avai
 - **Automation:** n8n / CRM / Google Sheets workflows (enquiry, visit booking, reminders)
 - **Team training** and custom modules for your agency
 
-Contact: open an [issue](https://github.com/igjitendra/real-estate-whatsapp-marketing-pro/issues) with the title "Support request", or reach out via [github.com/igjitendra](https://github.com/igjitendra).
+**Contact:**
+- 💬 WhatsApp: [+91 63876 17678](https://wa.me/916387617678?text=Hi%2C%20I%20need%20help%20with%20Real%20Estate%20WhatsApp%20Marketing%20Pro)
+- 🐞 Bugs and feature requests: [GitHub Issues](https://github.com/igjitendra/real-estate-whatsapp-marketing-pro/issues)
 
 ## Contributing
 Pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).

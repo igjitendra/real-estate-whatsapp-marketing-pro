@@ -53,6 +53,7 @@ for r in required:
     if not os.path.exists(r): fail(f"missing {r}")
 
 # 5. Secrets / private data / forbidden promises
+SUPPORT_ALLOW = {"916387617678"}  # public support WhatsApp number (README, FAQ, landing page)
 bad = [(r"EAA[A-Za-z0-9]{20,}", "looks like a Meta access token"),
        (r"sk-[A-Za-z0-9]{20,}", "looks like an API key"),
        (r"[A-Za-z0-9._%+-]+@gmail\.com", "personal email"),
@@ -63,6 +64,7 @@ for f in md_files + ["LICENSE"]:
     txt = open(f, encoding="utf-8").read()
     for pat, why in bad:
         for hit in re.findall(pat, txt):
+            if hit in SUPPORT_ALLOW: continue
             fail(f"{os.path.relpath(f)}: {why}: {hit}")
 
 # 6. Empty files

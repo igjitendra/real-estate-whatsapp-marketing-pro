@@ -1,6 +1,17 @@
 # Changelog
 Format: [Keep a Changelog](https://keepachangelog.com). Versioning: [SemVer](https://semver.org).
 
+## [1.2.0] - 2026-12-30
+### Added
+- Support contact: WhatsApp +91 63876 17678 (README, FAQ, landing page).
+- Regression run on Claude Code: 12/12 pass after fixes (see `tests/TEST_REPORT.md`).
+### Fixed
+- The model could list messaging-limit tier numbers "from memory". Now explicitly forbidden, with a required explanation of how limits work.
+- Host apps can capture `/help`, so the help command is now `/re-help`. Slash commands are treated as keywords, and the model no longer says a command "isn't installed".
+### Changed
+- Windsurf adapter is now a native Agent Skill (`.windsurf/skills/`), checked against the official docs (docs.devin.ai). Workflows no longer use YAML frontmatter. The rule file moved to `legacy-rule/`.
+- Installation: `.agents/skills/` noted as one location shared by Codex, Cursor, Antigravity and Windsurf.
+
 ## [1.1.0] - 2026-12-30
 ### Changed
 - License changed to **MIT** (open source). Added a professional services section to the README.

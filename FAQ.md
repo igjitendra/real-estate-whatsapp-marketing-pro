@@ -1,6 +1,6 @@
 # FAQ
 
-**Is it free?** Yes. It's MIT-licensed: use it, modify it, even use it with clients. Paid setup and support are optional (see the README).
+**Is it free?** Yes. It's MIT-licensed: use it, modify it, even use it with clients. Paid setup and support are optional: WhatsApp [+91 63876 17678](https://wa.me/916387617678).
 
 **Will my templates get approved?** We follow Meta's published guidelines to improve your chances, but approval is Meta's decision and can't be guaranteed.
 

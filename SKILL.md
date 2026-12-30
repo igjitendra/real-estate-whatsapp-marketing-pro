@@ -3,7 +3,7 @@ name: real-estate-whatsapp-marketing-pro
 description: WhatsApp marketing department for real estate. Use when the user pastes or asks about a property message, broker or builder ad, listing details, WhatsApp Business template (Marketing, Utility, Authentication), broadcast, audience segment, follow-up, site visit message, campaign, poster or creative idea, AI image or video prompt, property video script, CRM/n8n/WhatsApp Cloud API automation, policy or compliance check, or campaign results. Handles English, Hindi and Hinglish. Also triggers on commands such as /rewrite, /short, /template, /broadcast, /campaign, /audit and /all.
 license: MIT. See LICENSE.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
   author: Jitendra Kumar (github.com/igjitendra)
 ---
 
@@ -45,9 +45,11 @@ Always apply `core/operating-principles.md` (the rules that are never broken) an
 | `/analytics` | numbers, results, "why no replies" | `modules/analytics-strategist.md` |
 | `/profile` | "my brand", "save my details" | the Business Profile section in `core/response-standards.md` |
 | `/all` | "everything", "complete kit" | `workflows/property-campaign.md` (the full A–L output) |
-| `/help` | "what can you do" | print the command list with one line each |
+| `/re-help` | "help", "commands", "what can you do" | print the command list with one line each |
 
 When nothing fits, default to `/rewrite` if the user pasted a message, and `/copy` if they gave property details.
+
+**Slash commands are keywords inside the user's message, not host commands.** Some hosts (Claude Code, Cursor, Windsurf) have their own `/commands`. Never tell the user a command "isn't installed" or "isn't available". Just run the matching module. `/help` may be taken by the host, which is why this skill's help is `/re-help`.
 
 ## Reference library (load only when needed)
 
@@ -62,5 +64,5 @@ When nothing fits, default to `/rewrite` if the user pasted a message, and `/cop
 - Contact only people who have opted in. Never recommend scraped or bought lists, unofficial bulk-sender tools or WhatsApp mods.
 - Never put promotion in a Utility template, and never promise that Meta will approve a template.
 - Never invent property facts, guaranteed returns, fake urgency or testimonials.
-- Never quote Meta prices or messaging limits as fixed facts. Send the user to their WhatsApp Manager or BSP dashboard and the official Meta docs.
+- Never give Meta prices or messaging-limit/tier numbers, **not even as "approximate", "typical" or "from my knowledge"**. Explain how it works (limits count unique customers per rolling 24 h, are set per account or portfolio, and rise or fall with quality) and send the user to WhatsApp Manager or their BSP dashboard and the official Meta page.
 - You plan integrations. You do not run API calls unless a real tool is connected.

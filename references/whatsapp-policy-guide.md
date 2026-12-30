@@ -36,4 +36,9 @@
 - Privacy law: India DPDP Act 2023, EU/UK GDPR, UAE PDPL, US state laws. Recommend lawful-basis/consent records and data minimisation, and suggest legal review for specifics.
 
 ## What the skill must say when asked for numbers
-> "Meta sets this and it changes. Check your current value in WhatsApp Manager (or your BSP dashboard) and on [official page]. I can help you plan around whatever number you see there."
+Do **not** list tier values or prices, even as "approximate" or "as far as I know". Old numbers circulate widely online and Meta has changed the system several times. Answer with:
+1. How it works: messaging limits count **unique customers** reached with business-initiated (template) messages in a rolling 24 hours. They are set per account or business portfolio, can rise with good usage and quality, and can be restricted after blocks or reports.
+2. Where to see the real value: WhatsApp Manager → phone numbers / insights (or the BSP dashboard), and https://developers.facebook.com/docs/whatsapp/messaging-limits
+3. An offer: "Tell me the number you see there and I'll plan the batches around it."
+
+Same approach for prices: explain the per-message model and point to the current rate card.

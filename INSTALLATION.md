@@ -33,8 +33,10 @@ Cursor loads Agent Skills natively.
 - Restart Cursor. The agent uses it automatically, or type `/` in Agent chat and pick it.
 - Older Cursor without skills: copy `dist/cursor/legacy-rule/.cursor/rules/` and the skill folder (at `.cursor/skills/…`) into the project.
 
-## 4. Windsurf
-Copy the contents of `dist/windsurf/` into the project root (`.windsurf/rules/`, `.windsurf/workflows/`, skill folder). Reload. Use `/re-rewrite`, `/re-template`, `/re-campaign` … or plain language.
+## 4. Windsurf (Devin Desktop)
+Windsurf loads Agent Skills natively. Copy the contents of `dist/windsurf/` into the project root (`.windsurf/skills/real-estate-whatsapp-marketing-pro/` + optional `.windsurf/workflows/re-*.md`). New path names work too (`.devin/skills/`, `.devin/workflows/`). Global: copy the skill folder to `~/.agents/skills/`. Reload, then ask in plain language, or use `/re-rewrite`, `/re-template` …
+
+**One copy for several tools:** a skill folder in `<project>/.agents/skills/` is read by Codex, Cursor, Antigravity and Windsurf.
 
 ## 5. Google Antigravity
 Copy `dist/antigravity/.agents/` into the workspace (skills + workflows), or the skill folder alone to `~/.gemini/antigravity/skills/` for global use. Older versions use `.agent/` instead of `.agents/`.
@@ -54,7 +56,9 @@ Copy `dist/antigravity/.agents/` into the workspace (skills + workflows), or the
 | Codex validation error | The `name`/`description` must stay single-line. Don't edit the frontmatter formatting |
 | ChatGPT ignores the rules | Check the full instructions were pasted (about 5.6k characters) and the knowledge files uploaded. Start a new chat |
 | `python3` not found (Windows) | Install Python from python.org and use `py scripts\build.py` |
-| Windsurf workflows missing | The files must be in `.windsurf/workflows/` at the workspace root. Reload the window |
+| Windsurf workflows missing | The files must be in `.windsurf/workflows/` (or `.devin/workflows/`) at the workspace root. Workflows run only when you type `/name`. Reload the window |
+| `/help` opens the app's own help | Use `/re-help` or just type "help". Many apps reserve some `/commands`; you can always describe the task in plain words |
+| Answers mention brands, tools or cities you didn't give | The AI app is mixing in your other memories, skills or connectors (seen in testing). Set a `/profile`, or turn off unrelated skills for clean results |
 | Output too long or cut off | Ask for one section at a time ("only the templates"), or use `/short` |
 | Hindi looks odd | Ask "simpler Hindi" or `/hinglish`. Set Languages in `/profile` |
 | Wrong currency or units | Set Currency & units in `/profile` |
