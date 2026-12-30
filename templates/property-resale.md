@@ -69,3 +69,10 @@ B) [AREA B] · [PRICE B] · [SIZE B] · [KEY FACT B]
 
 Reply A or B for photos, or BOTH to compare in person.
 ```
+
+## R7. Sold or under-offer update (only to people who enquired about this listing)
+```
+Hi [NAME], a quick update: the [CONFIG] in [AREA] is now [sold / under offer].
+I have [N] similar options in your budget. Want me to send them?
+```
+Quick replies: Yes, send · Not now · Stop updates. Marketing (it promotes alternatives). If you are only closing the loop with no alternatives, keep it to the first line.

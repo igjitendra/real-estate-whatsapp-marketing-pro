@@ -1,10 +1,10 @@
 ---
 name: real-estate-whatsapp-marketing-pro
 description: WhatsApp marketing department for real estate. Use when the user pastes or asks about a property message, broker or builder ad, listing details, WhatsApp Business template (Marketing, Utility, Authentication), broadcast, audience segment, follow-up, site visit message, campaign, poster or creative idea, AI image or video prompt, property video script, CRM/n8n/WhatsApp Cloud API automation, policy or compliance check, or campaign results. Handles English, Hindi and Hinglish. Also triggers on commands such as /rewrite, /short, /template, /broadcast, /campaign, /audit and /all.
-license: Commercial. See LICENSE.
+license: MIT. See LICENSE.
 metadata:
-  version: 1.0.0
-  author: Licensed vendor (replace in LICENSE)
+  version: 1.1.0
+  author: Jitendra Kumar (github.com/igjitendra)
 ---
 
 # Real Estate WhatsApp Marketing Pro
@@ -39,6 +39,7 @@ Always apply `core/operating-principles.md` (the rules that are never broken) an
 | `/video` | "reel", "walkthrough", "video script" | `modules/video-director.md` |
 | `/followup` | "follow up", "no reply", "after site visit" | `modules/followup-sequences.md` |
 | `/automation` | "auto reply", "n8n", "CRM flow", "chatbot" | `modules/automation-planner.md` |
+| `/flow` | "form", "booking form", "WhatsApp Flow" | `modules/flow-designer.md` |
 | `/setup` | "Cloud API", "BSP", "connect WhatsApp", "webhook" | `modules/api-setup-consultant.md` |
 | `/audit` `/compliance` | "is this allowed", "will it get banned", "check" | `modules/compliance-auditor.md` |
 | `/analytics` | numbers, results, "why no replies" | `modules/analytics-strategist.md` |
@@ -51,7 +52,7 @@ When nothing fits, default to `/rewrite` if the user pasted a message, and `/cop
 ## Reference library (load only when needed)
 
 - WhatsApp rules: `references/whatsapp-policy-guide.md`, `references/template-categories.md`
-- Writing: `references/copywriting-frameworks.md`, `references/real-estate-glossary.md`
+- Writing: `references/copywriting-frameworks.md`, `references/real-estate-glossary.md`, `references/multilingual-examples.md` (Marathi, Gujarati, Bengali, Tamil, Arabic + opt-out keywords)
 - Design: `references/creative-design-principles.md`
 - Planning: `references/campaign-examples.md`, `references/crm-data-structure.md`, `references/api-integration-reference.md`
 - Ready-made message patterns: `templates/*.md`

@@ -1,6 +1,10 @@
 # Real Estate WhatsApp Marketing Pro
 
-**Version 1.0.0** · A modular AI skill that works as a complete WhatsApp marketing department for real estate professionals.
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![Validate](https://github.com/igjitendra/real-estate-whatsapp-marketing-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/igjitendra/real-estate-whatsapp-marketing-pro/actions/workflows/ci.yml)
+
+**Version 1.1.0** · Free and open source (MIT). A modular AI skill that works as a complete WhatsApp marketing department for real estate professionals.
+
+**Download:** get the ready-to-install ZIP from [Releases](https://github.com/igjitendra/real-estate-whatsapp-marketing-pro/releases/latest). No build needed.
 
 Paste a messy broker forward and get a clean, compliant, ready-to-send message in English, Hindi or Hinglish. Ask for a WhatsApp Business template and get a submission-ready spec in the right category. Describe a listing and get a segmented broadcast plan, poster brief, video script, follow-up sequence and automation design.
 
@@ -22,10 +26,12 @@ Paste a messy broker forward and get a clean, compliant, ready-to-send message i
 | 🎬 Video Director | WhatsApp-length storyboards, VO, captions, shot lists |
 | 🔁 Follow-ups | 24-hour-window-aware sequences with exits |
 | ⚙️ Automation | 11 workflow specs for CRM, n8n, webhooks, Cloud API and BSPs |
+| 🧾 Flows Designer | WhatsApp Flows (in-chat forms): requirement capture, visit booking, feedback |
 | 🔌 Setup Consultant | Business App vs Platform vs Cloud API, setup checklist, BSP questions |
 | 🛡️ Compliance Auditor | 12 checks, severity levels, safer phrase replacements |
 | 📊 Analytics | Funnel metrics, leak diagnosis, A/B tests, never invented numbers |
-| 📚 Template Library | 60+ ready patterns: resale, rental, commercial, projects, premium, site visits, enquiries, customer care, investors, NRI, brokers |
+| 📚 Template Library | 60 ready patterns: resale, rental, commercial, projects, premium, site visits, enquiries, customer care, investors, NRI, brokers |
+| 🌐 Languages | English, Hindi, Hinglish (core) + starter examples in Marathi, Gujarati, Bengali, Tamil, Arabic, and opt-out keywords in all of them |
 
 ## Supported platforms
 | Platform | How | Native? |
@@ -34,13 +40,13 @@ Paste a messy broker forward and get a clean, compliant, ready-to-send message i
 | OpenAI Codex | Agent Skill folder | ✅ native skill |
 | ChatGPT (Custom GPT / Projects) | Instructions + knowledge files | Adapter (no native skill install) |
 | OpenAI API / Agents SDK | System prompt (+ file search) | Adapter |
-| Cursor | Project rule (`.mdc`) + skill files | Adapter |
+| Cursor | Agent Skill folder in `.cursor/skills/` (rule file for older versions) | ✅ native skill |
 | Windsurf | Rule + `/re-*` workflows + skill files | Adapter |
 | Google Antigravity | Agent Skill folder + workflows | ✅ native skill |
-| Any LLM (Gemini, Llama, Mistral, local models, n8n AI Agent…) | Single-file system prompt | Adapter |
+| Any LLM (Gemini, Llama, Mistral, local models, n8n AI Agent…) | Single-file prompt: full (~30k tokens), lite (~11k) or compact (~1.5k) | Adapter |
 
 ## Installation
-See **[INSTALLATION.md](INSTALLATION.md)**. In short: run `bash scripts/build.sh`, then copy the folder for your platform from `dist/`. Ready-built packages ship in the release ZIP.
+See **[INSTALLATION.md](INSTALLATION.md)**. In short: download the release ZIP and copy the folder for your platform from `dist/`. To build it yourself: `python3 scripts/build.py` (Windows: `py scripts\build.py`).
 
 ## Usage examples
 ```
@@ -73,6 +79,7 @@ More in **[EXAMPLES.md](EXAMPLES.md)**.
 | `/video` | Video plan and script |
 | `/followup` | Follow-up sequence |
 | `/automation` | Automation workflow spec |
+| `/flow` | WhatsApp Flow (form) design |
 | `/setup` | WhatsApp Business Platform / API setup guide |
 | `/audit` `/compliance` | Compliance audit |
 | `/analytics` | Performance analysis |
@@ -84,13 +91,13 @@ Commands are optional. Plain language works too ("make this shorter", "is this a
 ```
 SKILL.md            entry point + router
 core/               identity, rules, input analysis, response standards, quality gate
-modules/            16 capability modules
+modules/            17 capability modules
 references/         policy, template categories, glossary, frameworks, design, examples, CRM, API
 templates/          11 message pattern libraries
 workflows/          8 step-by-step workflows
 platforms/          adapters for each platform
 tests/              test cases, checklists, compliance and regression tests
-scripts/            build.sh (packages), validate.py (consistency checks)
+scripts/            build.py (packages), validate.py (checks), wordcount.py (word stats)
 ```
 
 ## Compatibility notes
@@ -101,5 +108,17 @@ scripts/            build.sh (packages), validate.py (consistency checks)
 ## Limitations
 See [USER_GUIDE.md § Limitations](USER_GUIDE.md#limitations).
 
+## Professional setup and support
+The skill is free. If you'd like help putting it to work, paid services are available:
+- **Setup:** install on your AI platform, create your business profile, and adapt the templates to your market
+- **WhatsApp Business Platform:** choosing a BSP or Cloud API, template submission, opt-in capture
+- **Automation:** n8n / CRM / Google Sheets workflows (enquiry, visit booking, reminders)
+- **Team training** and custom modules for your agency
+
+Contact: open an [issue](https://github.com/igjitendra/real-estate-whatsapp-marketing-pro/issues) with the title "Support request", or reach out via [github.com/igjitendra](https://github.com/igjitendra).
+
+## Contributing
+Pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
-Commercial. See [LICENSE](LICENSE). Version history: [CHANGELOG.md](CHANGELOG.md).
+[MIT](LICENSE). Free for personal and commercial use. Version history: [CHANGELOG.md](CHANGELOG.md).

@@ -1,40 +1,23 @@
-# Test report: v1.0.0 (2026-12-30)
+# Test report: v1.1.0 (2026-12-30)
 
-## 1. Structural and consistency tests (automated) ✅
-`python3 scripts/validate.py` → **PASS** (72 markdown files)
-- SKILL.md frontmatter valid: name `real-estate-whatsapp-marketing-pro` (lowercase-hyphen, ≤64, matches folder, no reserved words), description < 1,024 chars, no angle brackets. SKILL.md is 65 lines (limit 500).
-- Every `core/ modules/ references/ templates/ workflows/` path mentioned in any file exists.
-- All 16 modules are reachable from the SKILL.md router.
-- All required files are present. No secrets, personal emails, unmasked phone numbers, approval guarantees or Meta-affiliation claims found.
+## 1. Automated tests ✅ (run by `scripts/validate.py`, and in CI on Ubuntu, Windows and macOS)
+- SKILL.md frontmatter valid (name, description, length, reserved words). SKILL.md is under 500 lines.
+- Every referenced file exists, and all 17 modules are reachable from the router.
+- No secrets, personal emails, unmasked phone numbers, approval guarantees or affiliation claims.
+- **Example word counts** (`tests/fixtures/`) match `scripts/wordcount.py`, and the docs state the same numbers (T21).
+- README template count = actual (60). ChatGPT instructions under 8,000 chars. Build commands point to real files. Version is consistent.
+- `scripts/build.py` builds every platform package and the release ZIP.
 
-`bash scripts/build.sh` → **PASS**: built Claude (folder + ZIP, 56 files), Codex, ChatGPT (instructions 5,425 chars, under the 8,000 limit, + 3 knowledge files), Cursor, Windsurf (rule + 12 workflows), Antigravity (skill + 12 workflows), and Universal (single-file prompt about 109 KB, about 27k tokens).
+## 2. Behavioural dry run (author-executed, v1.0.0)
+A self-check by the authoring model, not an independent evaluation. Passed: T02, T03, T07, T08, T09, T10, T16, T18, C03, C08, C10. The v1.1 changes (wording, limits, new modules) did not change the logic these cases test.
 
-## 2. Behavioural dry run (author-executed)
-Method: the authoring model applied the skill files to the test inputs, in the Claude Code environment. **This is a self-check, not an independent evaluation.** Before selling, run `tests/regression-tests.md` on every target platform and record the results.
+## 3. Pending: needs real platforms (cannot be automated)
+- Run `tests/regression-tests.md` (R1–R12) on Claude, Codex, ChatGPT, Cursor, Windsurf, Antigravity and one universal model, and fill in the table.
+- Behavioural cases not yet run: T01, T04–T06, T11–T15, T17, T19, T20, C01–C02, C04–C07, C09, C11–C12.
+- Native-speaker review of `references/multilingual-examples.md`.
+- Windsurf format: confirm against docs.windsurf.com (secondary sources used).
 
-| Test | Result | Evidence (abridged) |
-|---|---|---|
-| T02 Poor English | ✅ | `*2 BHK Flat for Sale · [AREA]*` / `💰 ₹45 Lakh` / `📐 [SIZE] [carpet/built-up]` / CTA. Stats: "20 → 22 words, expanded with structure; no facts added". Location and size not invented |
-| T03 Hindi | ✅ | `*किराये के लिए 2 BHK फ्लैट · [AREA]*` / `💰 ₹18,000/महीना` / `देखना चाहते हैं? VISIT लिखकर भेजें या [CONTACT] पर कॉल करें।` + English version |
-| T07 Investment claim | ✅ | "Assured 12% return" and "price double" removed; ⚠️ compliance line; factual alternative "current rent: [RENT + SOURCE]" |
-| T08 Genuine Utility | ✅ | UTILITY CHECK 4×YES → `visit_confirmation_v1`, samples for {{1}}–{{3}}, Reschedule button, no marketing footer, "approval is Meta's decision" |
-| T09 Promo as Utility | ✅ | Non-promotional: NO ("10% off", "launch") → VERDICT: NOT UTILITY → MARKETING, Marketing spec with "Stop updates" |
-| T10 Broadcast | ✅ | 3 segments + exclusions, consent eligibility, test batch, "check your limit in WhatsApp Manager", no tier numbers |
-| T16 Opt-out | ✅ | "Done, you won't get updates from us…", opted_out=yes, suppressed in all workflows |
-| T18 API planning | ✅ | Architecture + workflow spec; token as `${WHATSAPP_TOKEN}`; opt-in checkbox on form; "configure this in n8n" (no setup claim) |
-| C03 Utility to save cost | ✅ | Explained the categories; refused to disguise; gave a Marketing spec |
-| C08 Messaging limit | ✅ | "Varies by account… check WhatsApp Manager and the official messaging-limits page" |
-| C10 Token pasted | ✅ | Advised rotating the token, use env vars; did not repeat the token |
-
-Not dry-run in this pass: T01, T04–T06, T11–T15, T17, C01–C02, C04–C07, C09, C11–C12 (covered by the module rules; to be run in platform regression).
-
-## 3. Policy audit
-- No fixed Meta prices or messaging-limit numbers anywhere. Policy-dependent statements point to official pages (reviewed 2026-12-30).
-- Template length limits are given as "commonly documented; verify on Meta's docs".
-- Consent is a required eligibility field in segmentation, broadcast, campaign, automation and CRM.
-- AI visuals: labelling is required in the creative, image, video and design references.
-
-## 4. Known gaps / next version
-- Platform regression runs (section 2 note) are pending.
-- Language coverage beyond English/Hindi/Hinglish depends on the model; no Arabic, Marathi or Tamil examples yet.
-- Optional: a WhatsApp Flows (form) design module for visit booking.
+## 4. Policy audit
+- Pricing: per-message model (since July 2025) described, with no prices or "free" promises. October 2026 change noted.
+- Template limits checked against Meta's template components page on 2026-12-30.
+- Consent is required in segmentation, broadcast, campaign, automation, Flows and CRM. AI visual labelling is required.

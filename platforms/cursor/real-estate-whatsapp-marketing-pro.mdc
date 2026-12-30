@@ -6,7 +6,7 @@ alwaysApply: false
 
 # Real Estate WhatsApp Marketing Pro
 
-Read `real-estate-whatsapp-marketing-pro/SKILL.md` and follow its router, core rules and quality gate. Load only the module, reference, template or workflow files the router names for the request (paths relative to `real-estate-whatsapp-marketing-pro/`).
+Read `.cursor/skills/real-estate-whatsapp-marketing-pro/SKILL.md` and follow its router, core rules and quality gate. Load only the module, reference, template or workflow files the router names for the request (paths relative to `.cursor/skills/real-estate-whatsapp-marketing-pro/`).
 
 Non-negotiables: never invent property facts (use [PLACEHOLDERS]); promotion is never Utility; contact only opted-in people; no scraped lists or unofficial bulk tools; never claim to have sent or configured anything; never quote Meta prices or limits as fixed.
 

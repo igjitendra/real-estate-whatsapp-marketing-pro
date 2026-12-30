@@ -1,6 +1,6 @@
 # WhatsApp policy guide (maintained reference)
 
-> **Last reviewed:** 2026-12-30 (v1.0.0). Meta changes policies, pricing and limits often. This file summarises stable principles and points to official sources. **Before any decision that depends on a number, open the official page.** Product maintainers: re-check every link and statement at each release (see `CONTRIBUTING.md`).
+> **Last reviewed:** 2026-12-30 (v1.1.0). Meta changes policies, pricing and limits often. This file summarises stable principles and points to official sources. **Before any decision that depends on a number, open the official page.** Product maintainers: re-check every link and statement at each release (see `CONTRIBUTING.md`).
 
 ## Official sources (check these; URLs may move)
 | Topic | Where |
@@ -9,6 +9,7 @@
 | WhatsApp Business Terms / Commerce Policy | https://www.whatsapp.com/legal/business-policy/ |
 | Cloud API docs | https://developers.facebook.com/docs/whatsapp/cloud-api |
 | Message templates | https://developers.facebook.com/docs/whatsapp/business-management-api/message-templates |
+| Template components (limits) | https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components |
 | Template categorisation guidelines | Search "WhatsApp template categorization guidelines" on developers.facebook.com |
 | Pricing | https://developers.facebook.com/docs/whatsapp/pricing |
 | Messaging limits | https://developers.facebook.com/docs/whatsapp/messaging-limits |
@@ -23,7 +24,7 @@
 4. **Template categories:** Marketing, Utility, Authentication. Meta may re-categorise templates that don't match their category. See `template-categories.md`.
 5. **Quality matters:** blocks, reports and negative feedback lower quality ratings and can restrict messaging limits or pause templates.
 6. **Messaging limits are specific to the account** and change with usage, quality and verification. Never assume a universal number.
-7. **Pricing is set by Meta** (plus any BSP fees). It varies by category, country and over time. Never quote fixed prices.
+7. **Pricing is set by Meta** (plus any BSP fees). Since 1 July 2025 Meta charges **per message** (by template category and country), replacing conversation-based pricing. Which messages are free has changed since then (for example, Meta announced that some messages inside the customer service window become billable from 1 October 2026). Never quote prices or say a message type is free: check the current rate card.
 8. **No prohibited content** under the Business/Commerce policies, and no deceptive or misleading content.
 9. **Bots must offer a human path** where it is needed, and must not deceive users about who they are talking to.
 10. **Unofficial clients, mods and bulk-sender tools violate WhatsApp terms** and risk bans.

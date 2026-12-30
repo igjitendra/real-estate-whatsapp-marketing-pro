@@ -1,5 +1,7 @@
 # FAQ
 
+**Is it free?** Yes. It's MIT-licensed: use it, modify it, even use it with clients. Paid setup and support are optional (see the README).
+
 **Will my templates get approved?** We follow Meta's published guidelines to improve your chances, but approval is Meta's decision and can't be guaranteed.
 
 **Can I send to my whole phone contact list?** Only to people who opted in to receive WhatsApp messages from your business. The skill won't plan sends to scraped, bought or cold lists.
@@ -16,6 +18,8 @@
 
 **Is my client data safe?** The skill stores nothing. Data handling depends on the AI platform you use, so avoid pasting customers' ID documents or full personal records.
 
-**Which AI is best?** Any capable model works. Native skill platforms (Claude, Codex, Antigravity) load modules on demand and give the most consistent results.
+**Which AI is best?** Any capable model works. Native skill platforms (Claude, Codex, Cursor, Antigravity) load modules on demand and give the most consistent results. For small models, use the lite prompt.
+
+**Which languages?** English, Hindi and Hinglish are the core. Marathi, Gujarati, Bengali, Tamil and Arabic have starter examples that need native-speaker review. Other languages depend on the model.
 
 **How do I update it?** Replace the installed folder with the new version's folder. Your `business-profile.md` lives in your project and isn't overwritten.

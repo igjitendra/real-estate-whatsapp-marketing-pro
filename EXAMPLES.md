@@ -12,17 +12,15 @@ All names, numbers, places and prices are **SAMPLE / FICTIONAL**. Outputs are sh
 *3 BHK for Sale · Sector 50*
 💰 ₹1.35 Cr (negotiable)
 
-📐 1,450 sq ft (super area)
-🏢 7th floor · Park-facing
-🚗 2 car parks
+📐 1,450 sq ft super area
+🏢 7th floor · Park-facing · 2 car parks
+🏊 Pool, gym, clubhouse
+🚇 Near metro [station]
 
-Society amenities: pool, gym, clubhouse
-Close to the metro [add station / distance]
-
-Reply PHOTOS or VISIT, or call [CONTACT].
+Reply VISIT or call [CONTACT].
 ```
-📊 Original 46 words → Final 37 words (≈20% shorter)
-**Changes:** removed the forwarded tag, other broker's name and number, emoji walls and the "best investment" hype. **Missing:** metro station/distance, availability. **Note:** make sure you're authorised to market this listing.
+📊 Original 39 words → Final 31 words (≈21% shorter). Checked with `scripts/wordcount.py`; fixtures are in `tests/fixtures/`.
+**Changes:** removed the forwarded tag, other broker's name and number, emoji walls and the "best investment" hype. **Missing:** metro station name, availability. **Note:** make sure you're authorised to market this listing.
 
 ## 2. /hinglish
 ```

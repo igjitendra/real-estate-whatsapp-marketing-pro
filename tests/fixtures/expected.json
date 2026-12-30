@@ -1,0 +1,4 @@
+{
+  "rewriter-example": {"original": 40, "final": 31, "stated_in": "modules/message-rewriter.md", "stats": "Original 40 words → Final 31 words (≈22% shorter)"},
+  "gallery-example": {"original": 39, "final": 31, "stated_in": "EXAMPLES.md", "stats": "Original 39 words → Final 31 words (≈21% shorter)"}
+}

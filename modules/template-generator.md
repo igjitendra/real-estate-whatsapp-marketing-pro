@@ -42,15 +42,20 @@ Formatting:      *bold* allowed; no more than ~1 variable per 3–4 words; body 
 - Common rejection reasons: wrong category, vague or missing sample values, a variable at the start or end, too many variables for the text, spelling errors, shortened URLs, policy-restricted content.
 - Quality ratings depend on recipient feedback. Templates that people block or report get paused.
 
-## Limits table (as commonly documented; verify on Meta's template docs)
-| Element | Guide limit |
+## Limits table (checked 2026-12-30 against Meta's template components page and BSP docs; re-check before submitting)
+| Element | Limit |
 |---|---|
-| Template name | lowercase letters, digits, underscore |
-| Header text | 60 chars |
+| Template name | lowercase letters, digits, underscore (max 512) |
+| Header text | 60 chars, max 1 variable |
 | Body | 1,024 chars |
-| Footer | 60 chars |
-| Button text | 25 chars |
-| Buttons total | up to 10 (URL and phone buttons are capped lower; check docs) |
+| Footer | 60 chars, no variables |
+| Button label | 25 chars (quick reply, URL, phone) |
+| Buttons total | up to 10 |
+| URL buttons | max 2 per template (URL up to 2,000 chars) |
+| Phone button | max 1 per template (number up to 20 chars, international format with +) |
+| Grouping | quick replies and URL/phone buttons must be grouped, not mixed in between |
+Note: *interactive* (non-template) reply buttons inside the window have a shorter 20-char label limit.
+Source: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/components
 
 ## Authentication templates
 Meta supplies fixed preset wording for OTP templates ("{{1}} is your verification code…", with optional security and expiry lines) and copy-code / one-tap buttons. You cannot add property promotion, links or free text. Use them only for real login or verification codes, such as a customer portal. A site-visit confirmation code is **not** authentication; it is Utility.

@@ -15,7 +15,7 @@ Note: a phone number used on the Business Platform generally can't be used on th
 1. Meta Business portfolio (business.facebook.com). Business verification is recommended and often needed for higher limits.
 2. Choose a BSP, or Cloud API via Meta for Developers (create an app → add the WhatsApp product).
 3. Register a phone number that can receive an SMS or voice OTP, and set the display name per Meta's display name rules.
-4. Payment method in WhatsApp Manager (pricing is set by Meta and the BSP and changes; check the current rate cards).
+4. Payment method in WhatsApp Manager. Meta charges per message (by category and country), plus any BSP fee, and these rules change. Check the current rate cards.
 5. Create a System User and a permanent access token. Store it in a secrets manager or environment variable, never in code or chats.
 6. Configure the webhook URL (HTTPS) + verify token, and subscribe to messages and message status fields.
 7. Create and submit templates (`template-generator.md`).

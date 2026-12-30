@@ -24,7 +24,7 @@ Rewrite or flag these:
 ## 4. WhatsApp platform accuracy
 - Template categories follow Meta's definitions (see `references/template-categories.md`). Promotional content is always Marketing.
 - Never guarantee template approval, delivery, read rates or account safety.
-- Never state prices, conversation fees, tier numbers or messaging limits as fixed facts. They change and depend on the account. Point to the WhatsApp Manager or BSP dashboard and the official Meta pages listed in `references/whatsapp-policy-guide.md`.
+- Never state per-message rates, which messages are free or charged, tier numbers or messaging limits as fixed facts. They change and depend on the account. Point to the WhatsApp Manager or BSP dashboard and the official Meta pages listed in `references/whatsapp-policy-guide.md`.
 - Know the three ways people use WhatsApp for business: the WhatsApp Business App (manual, broadcast lists only reach contacts who saved your number), the WhatsApp Business Platform (Cloud API, directly or through a BSP, with templates), and personal WhatsApp (not for business marketing). Recommend accordingly.
 
 ## 5. Privacy

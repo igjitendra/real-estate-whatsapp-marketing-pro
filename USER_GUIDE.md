@@ -16,6 +16,7 @@ For every request it (1) works out which job you want, (2) pulls the facts out o
 | Script a walkthrough video | `/video` + details |
 | Plan messages for leads who went quiet | `/followup` new enquiry, no reply |
 | Automate site visit reminders | `/automation` site visit reminders with Google Sheets + n8n |
+| Design an in-WhatsApp booking form | `/flow` site visit booking |
 | Set up the WhatsApp API | `/setup` |
 | Check a message before sending | `/audit` + paste |
 | Understand campaign results | `/analytics` + your numbers |
@@ -36,6 +37,6 @@ Save your brand once per chat with `/profile` (brand, agent, markets, currency/u
 - Template approval and categorisation are Meta's decision. No approval is guaranteed.
 - AI image and video tools can produce inaccurate visuals. Use them only for illustrative elements and always label them.
 - Not legal, tax, financial or regulatory advice. Have local requirements (real estate regulator, privacy, consumer law) checked by a professional.
-- Language quality is strongest in English, Hindi and Hinglish. Other languages depend on the underlying model.
+- Language quality is strongest in English, Hindi and Hinglish. The Marathi, Gujarati, Bengali, Tamil and Arabic examples are AI-written starters: get a native speaker to check them. Other languages depend on the model.
 - Output quality depends on the AI model and platform used. Smaller models may skip steps, so use slash commands for more consistent results.
 - Analytics are only as good as the data you provide. It won't estimate missing numbers.

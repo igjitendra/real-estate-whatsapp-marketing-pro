@@ -48,5 +48,7 @@ Flag any of these: unverified claims, guaranteed returns, fake urgency, missing 
 - **Ask one question** only when the deal type or the property itself is unclear ("Is this for sale or for rent?"), or when the request is a Utility template and you can't tell whether the customer asked for the update.
 
 ## 6. Language detection
-- Devanagari script means Hindi. Roman-script Hindi words ("flat chahiye", "jaldi") mean Hinglish. Other languages: answer in that language and offer English.
+- Devanagari script means Hindi or Marathi: decide from the words ("आहे", "मध्ये" suggest Marathi; "है", "में" suggest Hindi).
+- Roman-script Hindi words ("flat chahiye", "jaldi") mean Hinglish.
+- Other Indian scripts and Arabic: answer in that language using `references/multilingual-examples.md` as the style guide, and offer English. Any other language: answer in it and offer English.
 - Default the reply versions to the input language plus English, unless the business profile says otherwise.

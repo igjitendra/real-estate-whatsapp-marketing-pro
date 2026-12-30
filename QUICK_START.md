@@ -1,8 +1,11 @@
 # Quick start (5 minutes)
 
 ## 1. Install (pick one)
-- **Claude app:** Settings → Capabilities/Skills → Upload → `dist/claude/real-estate-whatsapp-marketing-pro.zip`
+First download the ZIP from the GitHub [Releases](https://github.com/igjitendra/real-estate-whatsapp-marketing-pro/releases/latest) page and unzip it.
+
+- **Claude app:** Customize → Skills → + → Create skill → Upload a skill → `dist/claude/real-estate-whatsapp-marketing-pro.zip` (older versions: Settings → Capabilities)
 - **Claude Code:** copy `dist/claude/real-estate-whatsapp-marketing-pro/` to `~/.claude/skills/`
+- **Cursor:** copy `dist/cursor/.cursor/` into your project
 - **ChatGPT:** create a Custom GPT, paste `dist/openai/chatgpt/gpt-instructions.md`, upload the 3 knowledge files
 - **Anything else:** see [INSTALLATION.md](INSTALLATION.md)
 

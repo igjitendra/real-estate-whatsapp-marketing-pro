@@ -3,7 +3,7 @@
 **Command:** `/followup`. Per-step timing and message, with category awareness.
 
 ## The 24-hour customer service window (key concept)
-When a customer messages the business, a customer service window opens (24 h from their last message, per Meta docs). Inside it, the business can send free-form messages. Outside it, the business must use an approved template. Verify current behaviour and pricing on Meta's docs.
+When a customer messages the business, a customer service window opens (24 h from their last message, per Meta docs). Inside it, the business can send free-form messages. Outside it, the business must use an approved template. Verify current behaviour on Meta's docs. Messages inside the window are not automatically free: Meta's per-message pricing rules change, so check the rate card.
 **So:** design follow-ups that invite a reply (a question or quick-reply buttons). Every reply re-opens the window.
 
 ## Standard sequences
@@ -30,7 +30,7 @@ Personal 1:1 only, no templates where possible. Keep a factual written record ("
 Weekly: enquiries received, visits done, feedback summary, next steps. Utility if it reports on their active listing mandate.
 
 ### E. Opt-out
-On "STOP", "unsubscribe", "don't message" or "band karo" (any language): reply once with a confirmation ("Done, you won't get updates from us. Message anytime if you need help."), update the CRM `opted_out = yes`, and suppress from all lists.
+On "STOP", "unsubscribe", "don't message" or "band karo" (any language; keyword list in `references/multilingual-examples.md`): reply once with a confirmation ("Done, you won't get updates from us. Message anytime if you need help."), update the CRM `opted_out = yes`, and suppress from all lists.
 
 ## Output
 ```

@@ -7,8 +7,11 @@ The package root **is** a valid Agent Skill: `SKILL.md` with YAML frontmatter (`
 - One project: copy it to `<project>/.claude/skills/real-estate-whatsapp-marketing-pro/`
 - Restart Claude Code or start a new session. Check with "What skills do you have?" and try: `/rewrite` + a pasted message.
 
-## Claude apps (claude.ai / desktop / mobile)
-Settings → Capabilities (or Skills) → Upload skill → choose `real-estate-whatsapp-marketing-pro.zip`. Code execution / skills must be enabled on your plan. Menu names may differ by version.
+## Claude apps (claude.ai / desktop)
+1. Make sure code execution is on: Settings → Capabilities.
+2. Customize → Skills → **+** → Create skill → **Upload a skill** → choose `real-estate-whatsapp-marketing-pro.zip`. Older versions show this under Settings → Capabilities → Skills, and the desktop app may label it Plugins.
+3. The ZIP must contain the skill folder at its top level, as built. Don't rename the folder.
+Uploaded skills are private to your account. Docs: https://support.claude.com/en/articles/12512180
 
 ## Claude API / Agent SDK
 Upload the skill through the Skills API, or place it in the Agent SDK's skills directory (`.claude/skills/`) and enable skills in your options. See Anthropic's current Agent Skills docs.

@@ -23,7 +23,7 @@ Opt-out handling:   (keywords → suppress → confirm)
 2. **Lead qualification:** a quick-reply flow asks intent → budget band → area → timeline (one question per message), writes the fields, scores the lead (hot/warm/cold).
 3. **Property matching:** trigger: new listing added → query leads where intent/type/config/budget/area match and consent=yes → queue a review list for the agent, or send the `new_listing_alert` template.
 4. **Property sharing:** on "Send details": photos/PDF/location inside the window, log "details_sent".
-5. **Site visit scheduling:** offer slots (quick replies or a WhatsApp Flow/booking link) → create the calendar event → send a Utility confirmation.
+5. **Site visit scheduling:** offer slots (quick replies, or a WhatsApp Flow designed with `modules/flow-designer.md`, or a booking link) → create the calendar event → send a Utility confirmation.
 6. **Site visit reminders:** Utility template 24 h and 2 h before, with Reschedule/Cancel buttons → update the calendar.
 7. **Post-visit follow-up:** on visit marked done, the same-day feedback question → branch: interested → negotiation stage; not interested → capture the reason → re-match.
 8. **Negotiation updates:** human-led. Automation only logs and reminds the agent of the next step.
@@ -32,7 +32,7 @@ Opt-out handling:   (keywords → suppress → confirm)
 11. **Channel partner communication:** new listing → CP segment with agreed updates → inventory template; inbound CP replies are routed to the listing owner agent.
 
 ## Global error and opt-out handling (include in every design)
-- STOP keywords (multi-language list): set `opted_out`, send the confirmation, remove from all queues.
+- STOP keywords (multi-language list in `references/multilingual-examples.md`): set `opted_out`, send the confirmation, remove from all queues.
 - Failed send: log the error code, retry only if transient, flag the contact if the number is invalid.
 - Template paused/disabled: switch to the fallback template or hold, and alert the admin.
 - Missing variables: don't send. Route to the agent.

@@ -59,3 +59,10 @@ Reply DETAILS for the lease terms sheet.
 💰 [RENT]/month · [LOCK-IN/ESCALATION if given]
 Reply VISIT or call [CONTACT].
 ```
+
+## L7. Rented out, with similar options (to people who enquired)
+```
+Hi [NAME], the [CONFIG] in [AREA] has been rented out. Sorry we missed it this time.
+I have [N] similar flats around [RENT RANGE]. Shall I share them?
+```
+Marketing. Send only to enquirers who have opted in, and stop after one message if they don't reply.

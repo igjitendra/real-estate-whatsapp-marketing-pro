@@ -1,12 +1,13 @@
 # Cursor adapter
 
-Cursor uses **project rules** in `.cursor/rules/*.mdc` (frontmatter: `description`, `globs`, `alwaysApply`). The rule below is an *Agent Requested* rule: Cursor's agent pulls it in when a request matches the description, and the rule points the agent to the skill files.
+Cursor supports **Agent Skills** natively. It discovers `SKILL.md` folders in `.cursor/skills/` and `~/.cursor/skills/`, and for compatibility also reads `.agents/skills/` and `.claude/skills/`. The agent picks a skill from its description, or you can type `/` in Agent chat and choose it.
 
 ## Install
-1. Copy everything inside `dist/cursor/` into your project root. You get:
-   - `.cursor/rules/real-estate-whatsapp-marketing-pro.mdc`
-   - `real-estate-whatsapp-marketing-pro/` (the skill content)
-2. Reload Cursor. In Agent chat, type `@real-estate-whatsapp-marketing-pro` to attach the rule manually, or just ask ("Rewrite this property message: …").
-3. Optional: newer Cursor versions also read Agent Skills folders. If yours does, you can instead copy the skill folder to `.cursor/skills/`. Check Cursor's current docs.
+- **Project:** copy `dist/cursor/.cursor/skills/real-estate-whatsapp-marketing-pro/` into `<project>/.cursor/skills/`
+- **All projects:** copy the same folder to `~/.cursor/skills/`
+- Restart Cursor, then ask: "Rewrite this property message: …"
 
-Docs: https://docs.cursor.com/context/rules
+## Older Cursor versions (no skills)
+Copy `dist/cursor/legacy-rule/.cursor/rules/real-estate-whatsapp-marketing-pro.mdc` into `<project>/.cursor/rules/`, and keep the skill folder at `<project>/.cursor/skills/real-estate-whatsapp-marketing-pro/`. The rule is *Agent Requested* (`alwaysApply: false`) and points the agent to the skill files. Attach it manually with `@real-estate-whatsapp-marketing-pro`.
+
+Docs (checked 2026-12-30): https://cursor.com/docs/skills · https://docs.cursor.com/context/rules

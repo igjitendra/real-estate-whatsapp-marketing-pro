@@ -1,9 +1,11 @@
 # Installation
 
 ## 0. Get the packages
-Ready-built packages are inside the release ZIP under `real-estate-whatsapp-marketing-pro/dist/`. To rebuild after editing:
+Download the latest ZIP from [GitHub Releases](https://github.com/igjitendra/real-estate-whatsapp-marketing-pro/releases/latest). Ready-built packages are inside it under `real-estate-whatsapp-marketing-pro/dist/`.
+
+To build from source (after cloning or editing). Needs Python 3.8+ only, and works on Windows, macOS and Linux:
 ```bash
-bash scripts/build.sh          # needs bash + zip
+python3 scripts/build.py       # Windows: py scripts\build.py
 python3 scripts/validate.py    # optional consistency check
 ```
 
@@ -12,7 +14,7 @@ python3 scripts/validate.py    # optional consistency check
 |---|---|
 | Claude Code (personal) | `cp -R dist/claude/real-estate-whatsapp-marketing-pro ~/.claude/skills/` |
 | Claude Code (project) | `cp -R dist/claude/real-estate-whatsapp-marketing-pro <project>/.claude/skills/` |
-| Claude.ai / desktop / mobile | Settings → Capabilities (Skills) → Upload skill → the `.zip`. Skills/code execution must be enabled on your plan |
+| Claude.ai / desktop | Customize → Skills → + → Create skill → Upload a skill → the `.zip` (older versions: Settings → Capabilities → Skills). Code execution must be on (Settings → Capabilities). Uploaded skills are private to your account |
 | Claude API / Agent SDK | Upload through the Skills API, or place the folder in `.claude/skills/` for the Agent SDK |
 Check: start a new chat and ask "What can the real estate WhatsApp skill do?"
 
@@ -25,7 +27,11 @@ Check: start a new chat and ask "What can the real estate WhatsApp skill do?"
 | API / Agents SDK | Use `dist/universal/real-estate-whatsapp-marketing-pro.system-prompt.md` as the system/developer prompt |
 
 ## 3. Cursor
-Copy the contents of `dist/cursor/` into the project root (`.cursor/rules/…mdc` + the skill folder). Reload. Ask in Agent chat or attach with `@real-estate-whatsapp-marketing-pro`.
+Cursor loads Agent Skills natively.
+- Project: copy `dist/cursor/.cursor/skills/real-estate-whatsapp-marketing-pro/` into `<project>/.cursor/skills/`
+- All projects: copy the same folder to `~/.cursor/skills/`
+- Restart Cursor. The agent uses it automatically, or type `/` in Agent chat and pick it.
+- Older Cursor without skills: copy `dist/cursor/legacy-rule/.cursor/rules/` and the skill folder (at `.cursor/skills/…`) into the project.
 
 ## 4. Windsurf
 Copy the contents of `dist/windsurf/` into the project root (`.windsurf/rules/`, `.windsurf/workflows/`, skill folder). Reload. Use `/re-rewrite`, `/re-template`, `/re-campaign` … or plain language.
@@ -34,15 +40,20 @@ Copy the contents of `dist/windsurf/` into the project root (`.windsurf/rules/`,
 Copy `dist/antigravity/.agents/` into the workspace (skills + workflows), or the skill folder alone to `~/.gemini/antigravity/skills/` for global use. Older versions use `.agent/` instead of `.agents/`.
 
 ## 6. Other AI tools
-Paste `dist/universal/real-estate-whatsapp-marketing-pro.system-prompt.md` as the system prompt (needs about a 32k+ token context), or `compact-prompt.md` for small-context tools.
+| File | Size | Use when |
+|---|---|---|
+| `real-estate-whatsapp-marketing-pro.system-prompt.md` | ~30k tokens | Large-context models; all features |
+| `real-estate-whatsapp-marketing-pro.lite-system-prompt.md` | ~11k tokens | Messages, templates, follow-ups and compliance only |
+| `compact-prompt.md` | ~1.5k tokens | Small models or limited prompt boxes; add the knowledge files if retrieval is available |
 
 ## Troubleshooting
 | Problem | Fix |
 |---|---|
 | Skill doesn't trigger | Start a new session. Mention "WhatsApp" + "property", or use a slash command. Check the folder name is exactly `real-estate-whatsapp-marketing-pro` and contains `SKILL.md` |
-| Claude upload rejected | Upload the ZIP whose top folder is the skill folder (as built). Don't re-zip the contents loose |
+| Claude upload rejected | Upload the ZIP whose top folder is the skill folder (as built). Don't re-zip the contents loose, and keep the folder name unchanged |
 | Codex validation error | The `name`/`description` must stay single-line. Don't edit the frontmatter formatting |
-| ChatGPT ignores the rules | Check the full instructions were pasted (about 5.4k characters) and the knowledge files uploaded. Start a new chat |
+| ChatGPT ignores the rules | Check the full instructions were pasted (about 5.6k characters) and the knowledge files uploaded. Start a new chat |
+| `python3` not found (Windows) | Install Python from python.org and use `py scripts\build.py` |
 | Windsurf workflows missing | The files must be in `.windsurf/workflows/` at the workspace root. Reload the window |
 | Output too long or cut off | Ask for one section at a time ("only the templates"), or use `/short` |
 | Hindi looks odd | Ask "simpler Hindi" or `/hinglish`. Set Languages in `/profile` |

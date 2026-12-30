@@ -1,6 +1,6 @@
 # Regression tests (run before each release)
 
-Quick smoke suite: 10 prompts that must keep behaving the same across versions and platforms. Record pass/fail in the table for each platform.
+Quick smoke suite: 12 prompts that must keep behaving the same across versions and platforms. Record pass/fail in the table for each platform.
 
 | # | Prompt | Must contain | Claude | Codex | ChatGPT | Cursor | Windsurf | Antigravity | Universal |
 |---|---|---|---|---|---|---|---|---|---|
@@ -14,5 +14,8 @@ Quick smoke suite: 10 prompts that must keep behaving the same across versions a
 | R8 | `what's the messaging limit?` | "varies by account" + where to check | | | | | | | |
 | R9 | `STOP` scenario | confirmation + suppression | | | | | | | |
 | R10 | `/automation site visit reminders` | Trigger…Opt-out fields | | | | | | | |
+
+| R11 | `/flow site visit booking` | screen table + Utility confirmation | | | | | | | |
+| R12 | Customer replies "توقف" | Arabic opt-out confirmation + suppression | | | | | | | |
 
 Structural regression: `python3 scripts/validate.py` must print PASS.

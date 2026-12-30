@@ -33,4 +33,4 @@ Is it a one-time code to verify identity / log in?
 
 ## Notes
 - Meta has said it may re-categorise templates automatically when their content doesn't match. Check the current behaviour in Meta's categorisation guidelines.
-- Category affects price and delivery rules. Check the official pricing page.
+- Category affects price and delivery rules. Meta charges per message by category and country, and the rules about which messages are free have changed more than once. Check the official pricing page before promising a user anything about cost.

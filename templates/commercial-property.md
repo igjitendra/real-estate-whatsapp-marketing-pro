@@ -42,3 +42,14 @@ Current rent: [AMOUNT] (per lease, as provided)
 Reply SHEET for the investment summary. Figures are as per documents; please do your own due diligence.
 ```
 ⚠️ Never calculate or state a "yield" unless the user provides price and rent. If you do, show the formula and label it "gross yield on current rent, not guaranteed".
+
+## C5. Co-working or managed office
+```
+*Managed office / co-working · [BUILDING/AREA]*
+👥 [SEATS] seats · [CABINS/MEETING ROOMS if stated]
+💰 [PRICE] per seat/month · [what's included: internet, power, housekeeping]
+📄 Minimum term: [TERM]
+
+Reply VISIT for a tour or PLAN for the layout.
+```
+Use only the inclusions the user lists. Don't assume internet speed, power backup or 24×7 access.
